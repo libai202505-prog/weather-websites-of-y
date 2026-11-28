@@ -18,5 +18,25 @@
     "ai_briefing_zh": "宁波 夜间监测中，注意保暖",
     "ai_briefing_en": "宁波: Night watch, stay warm.",
     "alert": "📉 红色降温预警：1小时骤降10℃"
+  },
+  {
+    "name": "宁波",
+    "updateTime": "2026-11-29T07:15+08:00",
+    "temp": "5",
+    "feelsLike": "2",
+    "text": "多云",
+    "windDir": "南风",
+    "windScale": "2",
+    "windSpeed": "7",
+    "wind360": "180",
+    "humidity": "78",
+    "precip": "0.0",
+    "pressure": "1031",
+    "vis": "18",
+    "dew": "0",
+    "cloud": "0",
+    "ai_briefing_zh": "宁波多云，体感 2℃，有点湿冷，记得添衣保暖！",
+    "ai_briefing_en": "Ningbo is cloudy, feels like 2℃. It's damp and cold, dress warmly!",
+    "alert": null
   }
 ]

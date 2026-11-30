@@ -38,5 +38,25 @@
     "ai_briefing_zh": "上海晴朗 18℃，体感舒适。注意防晒保湿哦！",
     "ai_briefing_en": "Shanghai: Sunny, 18℃. Enjoy!",
     "alert": null
+  },
+  {
+    "name": "上海",
+    "updateTime": "2026-11-30T22:48+08:00",
+    "temp": "13",
+    "feelsLike": "12",
+    "text": "晴",
+    "windDir": "北风",
+    "windScale": "0",
+    "windSpeed": "0",
+    "wind360": "0",
+    "humidity": "86",
+    "precip": "0.0",
+    "pressure": "1023",
+    "vis": "11",
+    "dew": "1",
+    "cloud": "0",
+    "ai_briefing_zh": "上海 夜间监测中，注意保暖",
+    "ai_briefing_en": "上海: Night watch, stay warm.",
+    "alert": "📉 红色降温预警：1小时骤降6℃"
   }
 ]

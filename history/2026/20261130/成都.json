@@ -18,5 +18,25 @@
     "ai_briefing_zh": "成都 夜间监测中，注意保暖",
     "ai_briefing_en": "成都: Night watch, stay warm.",
     "alert": "🟧 橙色降温提示：1小时降温3℃"
+  },
+  {
+    "name": "成都",
+    "updateTime": "2026-11-30T11:37+08:00",
+    "temp": "13",
+    "feelsLike": "11",
+    "text": "多云",
+    "windDir": "北风",
+    "windScale": "2",
+    "windSpeed": "7",
+    "wind360": "0",
+    "humidity": "92",
+    "precip": "0.0",
+    "pressure": "963",
+    "vis": "16",
+    "dew": "9",
+    "cloud": "2",
+    "ai_briefing_zh": "成都多云 11℃，湿度 92%。潮湿微凉，记得添衣！",
+    "ai_briefing_en": "Chengdu: 11℃, damp. Keep warm!",
+    "alert": null
   }
 ]

@@ -3,6 +3,7 @@ import path from 'node:path';
 import fetch from 'node-fetch';
 import { fileURLToPath } from 'node:url';
 import TARGET_CITIES from './cities.js';
+import { hourlyCooling } from './hourly-cooling.js';
 
 // 🛠️ 手动构建 __dirname
 const __filename = fileURLToPath(import.meta.url);
@@ -184,7 +185,7 @@ async function sendPushPlus(title, content, topic) {
   }
 
   try {
-    const url = 'http://www.pushplus.plus/send';
+    const url = 'https://www.pushplus.plus/send';
     const body = {
       token: PUSHPLUS_TOKEN,
       title: title,
@@ -199,6 +200,7 @@ async function sendPushPlus(title, content, topic) {
 
     const response = await fetch(url, {
       method: 'POST',
+      redirect: 'error', // Do not forward the token to a redirect target.
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(body)
     });
@@ -337,19 +339,17 @@ async function run() {
       if (currentSeverity < 1) currentSeverity = 1;
     }
 
-    // 2. 📉 骤降判断 (结合旧数据)
-    const lastCity = lastData.cities.find(c => c.name === city.name);
-    if (lastCity && lastCity.feelsLike) {
-      const drop = parseInt(lastCity.feelsLike) - currentFeels;
-
-      if (!Number.isNaN(drop) && drop > 0) {
-        if (drop >= THRESHOLDS.DROP_RED) {
-          myAlerts.push(`📉 红色降温预警：1小时骤降${drop}℃`);
-          currentSeverity = 2; // 直接拉满
-        } else if (drop >= THRESHOLDS.DROP_ORANGE) {
-          myAlerts.push(`🟧 橙色降温提示：1小时降温${drop}℃`);
-          if (currentSeverity < 2) currentSeverity = 1;
-        }
+    // 2. 📉 骤降判断：上一条简报的体感和观测时间来自同一条记录
+    const cooling = hourlyCooling(dailyData?.[city.name], now);
+    if (cooling) {
+      const { drop, elapsedMinutes } = cooling;
+      const interval = elapsedMinutes === 60 ? '1小时' : `约${Math.round(elapsedMinutes)}分钟`;
+      if (drop >= THRESHOLDS.DROP_RED) {
+        myAlerts.push(`📉 红色降温预警：${interval}骤降${drop}℃`);
+        currentSeverity = 2;
+      } else if (drop >= THRESHOLDS.DROP_ORANGE) {
+        myAlerts.push(`🟧 橙色降温提示：${interval}降温${drop}℃`);
+        if (currentSeverity < 2) currentSeverity = 1;
       }
     }
 

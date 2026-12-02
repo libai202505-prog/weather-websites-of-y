@@ -18,5 +18,25 @@
     "ai_briefing_zh": "冰城寒意正浓，一定要裹紧羽绒服保暖呀！",
     "ai_briefing_en": "Freezing cold, please wrap up in warm clothes!",
     "alert": "🟧 橙色降温提示：1小时降温4℃"
+  },
+  {
+    "name": "哈尔滨",
+    "updateTime": "2026-12-02T16:15+08:00",
+    "temp": "-2",
+    "feelsLike": "-5",
+    "text": "阴",
+    "windDir": "西南风",
+    "windScale": "2",
+    "windSpeed": "10",
+    "wind360": "225",
+    "humidity": "50",
+    "precip": "0.2",
+    "pressure": "1012",
+    "vis": "19",
+    "dew": "-13",
+    "cloud": "100",
+    "ai_briefing_zh": "冰城气温跌至 -2℃，一定要穿厚棉衣保暖！",
+    "ai_briefing_en": "Freezing at -2℃, bundle up in your warm winter coat!",
+    "alert": null
   }
 ]

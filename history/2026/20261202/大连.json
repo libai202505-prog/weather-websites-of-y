@@ -18,5 +18,25 @@
     "ai_briefing_zh": "海风微凉阴天护航，添件厚衣再出门吧。",
     "ai_briefing_en": "Cool sea breeze, wear a jacket before you go.",
     "alert": null
+  },
+  {
+    "name": "大连",
+    "updateTime": "2026-12-02T16:15+08:00",
+    "temp": "10",
+    "feelsLike": "7",
+    "text": "多云",
+    "windDir": "南风",
+    "windScale": "2",
+    "windSpeed": "11",
+    "wind360": "180",
+    "humidity": "70",
+    "precip": "0.0",
+    "pressure": "1010",
+    "vis": "30",
+    "dew": "-5",
+    "cloud": "10",
+    "ai_briefing_zh": "多云降温，10℃ 添衣保暖别感冒啦。",
+    "ai_briefing_en": "Cool at 10℃, add a layer to stay healthy.",
+    "alert": null
   }
 ]

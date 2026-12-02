@@ -18,5 +18,25 @@
     "ai_briefing_zh": "气温较低寒风瑟瑟，出门防寒不能忘哦。",
     "ai_briefing_en": "Low temperature, keep yourself warm outside.",
     "alert": null
+  },
+  {
+    "name": "沈阳",
+    "updateTime": "2026-12-02T16:15+08:00",
+    "temp": "4",
+    "feelsLike": "2",
+    "text": "阴",
+    "windDir": "东风",
+    "windScale": "2",
+    "windSpeed": "8",
+    "wind360": "90",
+    "humidity": "42",
+    "precip": "0.0",
+    "pressure": "1016",
+    "vis": "12",
+    "dew": "-13",
+    "cloud": "91",
+    "ai_briefing_zh": "阴天寒冷，4℃ 的气温千万别冻着了。",
+    "ai_briefing_en": "Chilly at 4℃ under cloudy skies, stay warm!",
+    "alert": null
   }
 ]

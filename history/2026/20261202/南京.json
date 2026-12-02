@@ -18,5 +18,25 @@
     "ai_briefing_zh": "晨起大雾视线不佳，出行路上注意安全哦。",
     "ai_briefing_en": "Foggy morning, please be careful on the road.",
     "alert": "📉 红色降温预警：1小时骤降6℃"
+  },
+  {
+    "name": "南京",
+    "updateTime": "2026-12-02T16:15+08:00",
+    "temp": "19",
+    "feelsLike": "18",
+    "text": "霾",
+    "windDir": "东南风",
+    "windScale": "1",
+    "windSpeed": "2",
+    "wind360": "135",
+    "humidity": "59",
+    "precip": "0.0",
+    "pressure": "1015",
+    "vis": "5",
+    "dew": "-3",
+    "cloud": "91",
+    "ai_briefing_zh": "有轻度雾霾，19℃ 出门请戴好口罩防护。",
+    "ai_briefing_en": "Mild haze at 19℃, please wear a mask outside.",
+    "alert": null
   }
 ]

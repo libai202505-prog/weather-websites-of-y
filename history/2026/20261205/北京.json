@@ -18,5 +18,25 @@
     "ai_briefing_zh": "北京 夜间监测中，注意保暖",
     "ai_briefing_en": "北京: Night watch, stay warm.",
     "alert": null
+  },
+  {
+    "name": "北京",
+    "updateTime": "2026-12-05T11:48+08:00",
+    "temp": "4",
+    "feelsLike": "1",
+    "text": "雾",
+    "windDir": "东风",
+    "windScale": "2",
+    "windSpeed": "6",
+    "wind360": "90",
+    "humidity": "91",
+    "precip": "0.0",
+    "pressure": "1011",
+    "vis": "4",
+    "dew": "-9",
+    "cloud": "100",
+    "ai_briefing_zh": "雾气蒙蒙，气温 4℃ 湿度大，出行请戴好口罩并注意安全。",
+    "ai_briefing_en": "Foggy with 4℃, please wear a mask and stay safe.",
+    "alert": null
   }
 ]

@@ -18,5 +18,25 @@
     "ai_briefing_zh": "大连 夜间监测中，注意保暖",
     "ai_briefing_en": "大连: Night watch, stay warm.",
     "alert": null
+  },
+  {
+    "name": "大连",
+    "updateTime": "2026-12-05T11:48+08:00",
+    "temp": "4",
+    "feelsLike": "-2",
+    "text": "小雨",
+    "windDir": "东北风",
+    "windScale": "5",
+    "windSpeed": "37",
+    "wind360": "45",
+    "humidity": "95",
+    "precip": "0.4",
+    "pressure": "999",
+    "vis": "3",
+    "dew": "-5",
+    "cloud": "100",
+    "ai_briefing_zh": "大风降雨让大连只有 4℃，体感冰凉，记得防寒。",
+    "ai_briefing_en": "Rainy and windy at 4℃, feeling very cold, stay warm.",
+    "alert": "💨 北风警报：东北风 5级"
   }
 ]

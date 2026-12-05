@@ -38,5 +38,25 @@
     "ai_briefing_zh": "雾气蒙蒙，气温 4℃ 湿度大，出行请戴好口罩并注意安全。",
     "ai_briefing_en": "Foggy with 4℃, please wear a mask and stay safe.",
     "alert": null
+  },
+  {
+    "name": "北京",
+    "updateTime": "2026-12-05T21:37+08:00",
+    "temp": "4",
+    "feelsLike": "1",
+    "text": "阴",
+    "windDir": "西南风",
+    "windScale": "2",
+    "windSpeed": "9",
+    "wind360": "225",
+    "humidity": "92",
+    "precip": "0.0",
+    "pressure": "1013",
+    "vis": "3",
+    "dew": "-9",
+    "cloud": "98",
+    "ai_briefing_zh": "北京 夜间监测中，注意保暖",
+    "ai_briefing_en": "北京: Night watch, stay warm.",
+    "alert": null
   }
 ]

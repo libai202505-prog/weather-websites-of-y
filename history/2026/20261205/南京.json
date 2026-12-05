@@ -38,5 +38,25 @@
     "ai_briefing_zh": "晴空万里但风力较大，27℃ 气温下出门请防风。",
     "ai_briefing_en": "Sunny but windy at 27℃, please watch out for the wind.",
     "alert": null
+  },
+  {
+    "name": "南京",
+    "updateTime": "2026-12-05T21:37+08:00",
+    "temp": "22",
+    "feelsLike": "22",
+    "text": "多云",
+    "windDir": "北风",
+    "windScale": "3",
+    "windSpeed": "14",
+    "wind360": "0",
+    "humidity": "77",
+    "precip": "0.0",
+    "pressure": "1003",
+    "vis": "11",
+    "dew": "-3",
+    "cloud": "91",
+    "ai_briefing_zh": "南京 夜间监测中，注意保暖",
+    "ai_briefing_en": "南京: Night watch, stay warm.",
+    "alert": null
   }
 ]

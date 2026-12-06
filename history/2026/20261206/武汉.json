@@ -38,5 +38,25 @@
     "ai_briefing_zh": "东北风吹着有点凉，14℃ 的阴天要多穿一件衣裳。",
     "ai_briefing_en": "A bit chilly at 14℃ with wind. Bundle up nicely.",
     "alert": null
+  },
+  {
+    "name": "武汉",
+    "updateTime": "2026-12-06T20:48+08:00",
+    "temp": "10",
+    "feelsLike": "6",
+    "text": "小雨",
+    "windDir": "北风",
+    "windScale": "4",
+    "windSpeed": "25",
+    "wind360": "0",
+    "humidity": "98",
+    "precip": "0.0",
+    "pressure": "1007",
+    "vis": "6",
+    "dew": "4",
+    "cloud": "45",
+    "ai_briefing_zh": "春雨绵绵伴北风，体感湿冷，记得加件衣裳。",
+    "ai_briefing_en": "Chilly rain and cold wind, make sure to wear a coat.",
+    "alert": "💨 北风警报：北风 4级"
   }
 ]

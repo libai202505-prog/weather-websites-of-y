@@ -38,5 +38,25 @@
     "ai_briefing_zh": "零下 14℃ 冰天雪地，一定要全副武装再出门哦。",
     "ai_briefing_en": "Freezing at -14℃. Bundle up extremely well outside.",
     "alert": "❄️ 橙色寒冷提示：体感低至 -18℃"
+  },
+  {
+    "name": "哈尔滨",
+    "updateTime": "2026-12-06T20:48+08:00",
+    "temp": "-18",
+    "feelsLike": "-22",
+    "text": "多云",
+    "windDir": "北风",
+    "windScale": "2",
+    "windSpeed": "11",
+    "wind360": "0",
+    "humidity": "76",
+    "precip": "0.0",
+    "pressure": "1019",
+    "vis": "15",
+    "dew": "-13",
+    "cloud": "98",
+    "ai_briefing_zh": "滴水成冰的严寒，出门请把自己裹成小熊！",
+    "ai_briefing_en": "Freezing cold weather, bundle up like a warm bear!",
+    "alert": "🥶 红色极寒警报：体感低至 -22℃"
   }
 ]

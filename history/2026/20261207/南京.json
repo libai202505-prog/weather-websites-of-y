@@ -38,5 +38,25 @@
     "ai_briefing_zh": "西北风刮得有点冷，快把厚衣服穿起来！",
     "ai_briefing_en": "Cold northwest wind blowing, time for warm layers!",
     "alert": "💨 北风警报：西北风 6级"
+  },
+  {
+    "name": "南京",
+    "updateTime": "2026-12-07T22:25+08:00",
+    "temp": "7",
+    "feelsLike": "3",
+    "text": "雾",
+    "windDir": "北风",
+    "windScale": "4",
+    "windSpeed": "22",
+    "wind360": "0",
+    "humidity": "94",
+    "precip": "0.0",
+    "pressure": "1017",
+    "vis": "4",
+    "dew": "-3",
+    "cloud": "100",
+    "ai_briefing_zh": "南京 夜间监测中，注意保暖",
+    "ai_briefing_en": "南京: Night watch, stay warm.",
+    "alert": "💨 北风警报：北风 4级"
   }
 ]

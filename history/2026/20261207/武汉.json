@@ -38,5 +38,25 @@
     "ai_briefing_zh": "气温骤降，一定要裹紧羽绒服别感冒啦！",
     "ai_briefing_en": "Temperature dropped, bundle up in your down jacket!",
     "alert": "💨 北风警报：北风 4级"
+  },
+  {
+    "name": "武汉",
+    "updateTime": "2026-12-07T22:25+08:00",
+    "temp": "4",
+    "feelsLike": "0",
+    "text": "雾",
+    "windDir": "北风",
+    "windScale": "4",
+    "windSpeed": "22",
+    "wind360": "0",
+    "humidity": "100",
+    "precip": "1.1",
+    "pressure": "1019",
+    "vis": "4",
+    "dew": "4",
+    "cloud": "100",
+    "ai_briefing_zh": "武汉 夜间监测中，注意保暖",
+    "ai_briefing_en": "武汉: Night watch, stay warm.",
+    "alert": "💨 北风警报：北风 4级"
   }
 ]

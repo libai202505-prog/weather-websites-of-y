@@ -18,5 +18,25 @@
     "ai_briefing_zh": "冰城气温 -16℃ 滴水成冰，千万做好防寒保暖。",
     "ai_briefing_en": "Freezing at -16℃, please bundle up warmly.",
     "alert": "🥶 红色极寒警报：体感低至 -20℃"
+  },
+  {
+    "name": "哈尔滨",
+    "updateTime": "2026-12-08T22:48+08:00",
+    "temp": "-21",
+    "feelsLike": "-24",
+    "text": "晴",
+    "windDir": "西风",
+    "windScale": "2",
+    "windSpeed": "10",
+    "wind360": "270",
+    "humidity": "79",
+    "precip": "0.0",
+    "pressure": "1021",
+    "vis": "10",
+    "dew": "-13",
+    "cloud": "0",
+    "ai_briefing_zh": "哈尔滨 夜间监测中，注意保暖",
+    "ai_briefing_en": "哈尔滨: Night watch, stay warm.",
+    "alert": "🥶 红色极寒警报：体感低至 -24℃"
   }
 ]

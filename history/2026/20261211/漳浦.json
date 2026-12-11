@@ -18,5 +18,25 @@
     "ai_briefing_zh": "漳浦 夜间监测中，注意保暖",
     "ai_briefing_en": "漳浦: Night watch, stay warm.",
     "alert": null
+  },
+  {
+    "name": "漳浦",
+    "updateTime": "2026-12-11T19:15+08:00",
+    "temp": "17",
+    "feelsLike": "16",
+    "text": "雾",
+    "windDir": "东风",
+    "windScale": "2",
+    "windSpeed": "7",
+    "wind360": "90",
+    "humidity": "94",
+    "precip": "0.0",
+    "pressure": "1017",
+    "vis": "8",
+    "dew": "10",
+    "cloud": "100",
+    "ai_briefing_zh": "大雾天气视线不佳，出行请放慢脚步、注意安全。",
+    "ai_briefing_en": "Foggy conditions, please slow down and travel safely.",
+    "alert": null
   }
 ]

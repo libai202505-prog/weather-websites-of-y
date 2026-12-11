@@ -18,5 +18,25 @@
     "ai_briefing_zh": "上海 夜间监测中，注意保暖",
     "ai_briefing_en": "上海: Night watch, stay warm.",
     "alert": null
+  },
+  {
+    "name": "上海",
+    "updateTime": "2026-12-11T19:15+08:00",
+    "temp": "9",
+    "feelsLike": "7",
+    "text": "阴",
+    "windDir": "东北风",
+    "windScale": "2",
+    "windSpeed": "6",
+    "wind360": "45",
+    "humidity": "61",
+    "precip": "0.0",
+    "pressure": "1032",
+    "vis": "12",
+    "dew": "1",
+    "cloud": "100",
+    "ai_briefing_zh": "阴天伴随 9℃，记得穿保暖衣物，心情也要晴朗。",
+    "ai_briefing_en": "Cloudy and 9℃, wear warm clothes and stay cheerful.",
+    "alert": null
   }
 ]

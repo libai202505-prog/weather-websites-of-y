@@ -18,5 +18,25 @@
     "ai_briefing_zh": "广州 夜间监测中，注意保暖",
     "ai_briefing_en": "广州: Night watch, stay warm.",
     "alert": null
+  },
+  {
+    "name": "广州",
+    "updateTime": "2026-12-17T07:37+08:00",
+    "temp": "9",
+    "feelsLike": "5",
+    "text": "多云",
+    "windDir": "北风",
+    "windScale": "4",
+    "windSpeed": "23",
+    "wind360": "0",
+    "humidity": "93",
+    "precip": "0.0",
+    "pressure": "1013",
+    "vis": "30",
+    "dew": "10",
+    "cloud": "100",
+    "ai_briefing_zh": "多云伴有微凉北风，记得加件薄外套。",
+    "ai_briefing_en": "Cloudy with a cool breeze, remember a thin jacket.",
+    "alert": "💨 北风警报：北风 4级"
   }
 ]

@@ -38,5 +38,25 @@
     "ai_briefing_zh": "极寒天气伴有霾，严寒保暖重防备。",
     "ai_briefing_en": "Extreme cold and smog, stay heavily bundled up.",
     "alert": "🥶 红色极寒警报：体感低至 -22℃"
+  },
+  {
+    "name": "哈尔滨",
+    "updateTime": "2026-12-17T12:37+08:00",
+    "temp": "-7",
+    "feelsLike": "-12",
+    "text": "霾",
+    "windDir": "西南风",
+    "windScale": "4",
+    "windSpeed": "22",
+    "wind360": "225",
+    "humidity": "51",
+    "precip": "0.0",
+    "pressure": "1001",
+    "vis": "11",
+    "dew": "-14",
+    "cloud": "10",
+    "ai_briefing_zh": "冰城雾霾天伴随严寒，出行请戴好口罩注意保暖！",
+    "ai_briefing_en": "Hazy and freezing in Harbin, wear a mask and keep warm!",
+    "alert": null
   }
 ]

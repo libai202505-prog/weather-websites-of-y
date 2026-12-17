@@ -38,5 +38,25 @@
     "ai_briefing_zh": "冰冻大雾超级冷，尽量待在温暖室内。",
     "ai_briefing_en": "Extremely cold and foggy, stay indoors where it's warm.",
     "alert": null
+  },
+  {
+    "name": "武汉",
+    "updateTime": "2026-12-17T12:37+08:00",
+    "temp": "3",
+    "feelsLike": "1",
+    "text": "多云",
+    "windDir": "东北风",
+    "windScale": "2",
+    "windSpeed": "11",
+    "wind360": "45",
+    "humidity": "0",
+    "precip": "0.0",
+    "pressure": "1028",
+    "vis": "4",
+    "dew": "0",
+    "cloud": "99",
+    "ai_briefing_zh": "云层虽厚但空气干燥，记得多补充水分滋润皮肤哦。",
+    "ai_briefing_en": "Cloudy and dry today, remember to drink more water.",
+    "alert": null
   }
 ]

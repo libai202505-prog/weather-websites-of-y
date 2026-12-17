@@ -38,5 +38,25 @@
     "ai_briefing_zh": "大雾天出行要慢行，多穿点别冻着。",
     "ai_briefing_en": "Drive slowly in the fog, dress warmly.",
     "alert": null
+  },
+  {
+    "name": "杭州",
+    "updateTime": "2026-12-17T12:37+08:00",
+    "temp": "4",
+    "feelsLike": "1",
+    "text": "雾",
+    "windDir": "北风",
+    "windScale": "2",
+    "windSpeed": "7",
+    "wind360": "0",
+    "humidity": "75",
+    "precip": "0.0",
+    "pressure": "1024",
+    "vis": "7",
+    "dew": "1",
+    "cloud": "10",
+    "ai_briefing_zh": "大雾弥漫视线不佳，出行路上请务必注意交通安全。",
+    "ai_briefing_en": "Foggy visibility is low, please travel safely on the road.",
+    "alert": null
   }
 ]

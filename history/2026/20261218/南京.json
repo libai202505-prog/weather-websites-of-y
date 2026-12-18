@@ -58,5 +58,25 @@
     "ai_briefing_zh": "冰冷的雨水加上大风，今天一定要全副武装出门。",
     "ai_briefing_en": "Freezing rain and wind, bundle up before heading out.",
     "alert": null
+  },
+  {
+    "name": "南京",
+    "updateTime": "2026-12-18T15:37+08:00",
+    "temp": "3",
+    "feelsLike": "-4",
+    "text": "雨夹雪",
+    "windDir": "北风",
+    "windScale": "3",
+    "windSpeed": "18",
+    "wind360": "0",
+    "humidity": "98",
+    "precip": "1.2",
+    "pressure": "1026",
+    "vis": "1",
+    "dew": "4",
+    "cloud": "100",
+    "ai_briefing_zh": "雨夹雪来袭，体感低至 -4℃，一定要裹紧厚外套！",
+    "ai_briefing_en": "Sleet and -4℃, bundle up warm!",
+    "alert": null
   }
 ]

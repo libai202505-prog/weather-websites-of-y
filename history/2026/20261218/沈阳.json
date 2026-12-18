@@ -58,5 +58,25 @@
     "ai_briefing_zh": "阳光虽在但寒风刺骨，帽子围巾可不能少。",
     "ai_briefing_en": "Sunny yet biting cold, don't forget hats and scarves.",
     "alert": "❄️ 橙色寒冷提示：体感低至 -15℃"
+  },
+  {
+    "name": "沈阳",
+    "updateTime": "2026-12-18T15:37+08:00",
+    "temp": "-5",
+    "feelsLike": "-9",
+    "text": "晴",
+    "windDir": "西北风",
+    "windScale": "3",
+    "windSpeed": "14",
+    "wind360": "315",
+    "humidity": "35",
+    "precip": "0.0",
+    "pressure": "1029",
+    "vis": "30",
+    "dew": "-17",
+    "cloud": "10",
+    "ai_briefing_zh": "晴虽好但寒风刺骨，-5℃ 的天气保暖是第一位。",
+    "ai_briefing_en": "Sunny but -5℃, staying warm is priority.",
+    "alert": null
   }
 ]

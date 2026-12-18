@@ -58,5 +58,25 @@
     "ai_briefing_zh": "大风降温超冻人，减少外出或加厚棉衣哦。",
     "ai_briefing_en": "Strong wind and drop in temperature, stay indoors or bundle up.",
     "alert": "💨 北风警报：北风 5级"
+  },
+  {
+    "name": "大连",
+    "updateTime": "2026-12-18T15:37+08:00",
+    "temp": "-1",
+    "feelsLike": "-6",
+    "text": "阴",
+    "windDir": "西北风",
+    "windScale": "4",
+    "windSpeed": "24",
+    "wind360": "315",
+    "humidity": "39",
+    "precip": "0.0",
+    "pressure": "1024",
+    "vis": "30",
+    "dew": "-12",
+    "cloud": "93",
+    "ai_briefing_zh": "-1℃ 加上大风，体感冰凉，注意防风防冻。",
+    "ai_briefing_en": "Windy and -1℃, keep warm against the chill.",
+    "alert": "💨 北风警报：西北风 4级"
   }
 ]

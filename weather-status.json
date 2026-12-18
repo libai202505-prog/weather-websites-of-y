@@ -1,182 +1,182 @@
 {
-  "updateTime": "2026-12-18T01:14:37.165Z",
+  "updateTime": "2026-12-18T07:48:06.338Z",
   "cities": [
     {
       "name": "北京",
-      "temp": "-2",
-      "feelsLike": "-6",
-      "text": "晴",
-      "wind": "北风4级",
-      "humidity": "33",
-      "alert": "💨 北风警报：北风 4级"
+      "temp": "1",
+      "feelsLike": "-3",
+      "text": "多云",
+      "wind": "西南风3级",
+      "humidity": "38",
+      "alert": null
     },
     {
       "name": "成都",
-      "temp": "4",
-      "feelsLike": "1",
+      "temp": "7",
+      "feelsLike": "4",
       "text": "阴",
-      "wind": "东北风0级",
-      "humidity": "100",
+      "wind": "西风3级",
+      "humidity": "52",
       "alert": null
     },
     {
       "name": "重庆",
-      "temp": "8",
-      "feelsLike": "5",
+      "temp": "10",
+      "feelsLike": "7",
       "text": "阴",
-      "wind": "西北风2级",
-      "humidity": "80",
+      "wind": "西风2级",
+      "humidity": "67",
       "alert": null
     },
     {
       "name": "慈溪",
-      "temp": "6",
-      "feelsLike": "0",
-      "text": "中雨",
-      "wind": "南风2级",
+      "temp": "9",
+      "feelsLike": "6",
+      "text": "阴",
+      "wind": "北风2级",
       "humidity": "100",
       "alert": null
     },
     {
       "name": "大连",
-      "temp": "-4",
-      "feelsLike": "-10",
-      "text": "多云",
-      "wind": "北风5级",
-      "humidity": "40",
-      "alert": "💨 北风警报：北风 5级"
+      "temp": "-1",
+      "feelsLike": "-6",
+      "text": "阴",
+      "wind": "西北风4级",
+      "humidity": "39",
+      "alert": "💨 北风警报：西北风 4级"
     },
     {
       "name": "广州",
-      "temp": "13",
-      "feelsLike": "10",
-      "text": "多云",
-      "wind": "北风3级",
+      "temp": "14",
+      "feelsLike": "9",
+      "text": "阵雨",
+      "wind": "北风4级",
       "humidity": "90",
-      "alert": null
+      "alert": "💨 北风警报：北风 4级"
     },
     {
       "name": "哈尔滨",
-      "temp": "-14",
-      "feelsLike": "-18",
+      "temp": "-11",
+      "feelsLike": "-15",
       "text": "晴",
       "wind": "西风4级",
-      "humidity": "59",
-      "alert": "❄️ 橙色寒冷提示：体感低至 -18℃"
+      "humidity": "46",
+      "alert": "❄️ 橙色寒冷提示：体感低至 -15℃"
     },
     {
       "name": "杭州",
-      "temp": "4",
-      "feelsLike": "-2",
-      "text": "小雨",
+      "temp": "5",
+      "feelsLike": "1",
+      "text": "雾",
       "wind": "北风3级",
-      "humidity": "95",
+      "humidity": "97",
       "alert": null
     },
     {
       "name": "昆明",
-      "temp": "8",
-      "feelsLike": "6",
-      "text": "晴",
-      "wind": "北风1级",
-      "humidity": "96",
+      "temp": "17",
+      "feelsLike": "14",
+      "text": "多云",
+      "wind": "西南风6级",
+      "humidity": "32",
       "alert": null
     },
     {
       "name": "南京",
-      "temp": "1",
-      "feelsLike": "-5",
-      "text": "小雨",
-      "wind": "东风4级",
-      "humidity": "97",
+      "temp": "3",
+      "feelsLike": "-4",
+      "text": "雨夹雪",
+      "wind": "北风3级",
+      "humidity": "98",
       "alert": null
     },
     {
       "name": "宁波",
-      "temp": "6",
-      "feelsLike": "0",
-      "text": "中雨",
+      "temp": "8",
+      "feelsLike": "5",
+      "text": "雾",
       "wind": "西北风2级",
-      "humidity": "97",
+      "humidity": "96",
       "alert": null
     },
     {
       "name": "青岛",
-      "temp": "0",
-      "feelsLike": "-5",
+      "temp": "3",
+      "feelsLike": "-2",
       "text": "阴",
-      "wind": "西北风4级",
-      "humidity": "69",
-      "alert": "💨 北风警报：西北风 4级"
+      "wind": "北风5级",
+      "humidity": "52",
+      "alert": "💨 北风警报：北风 5级"
     },
     {
       "name": "厦门",
-      "temp": "17",
-      "feelsLike": "15",
+      "temp": "21",
+      "feelsLike": "21",
       "text": "阴",
-      "wind": "西北风2级",
-      "humidity": "90",
+      "wind": "北风2级",
+      "humidity": "74",
       "alert": null
     },
     {
       "name": "上海",
-      "temp": "7",
-      "feelsLike": "2",
-      "text": "小雨",
-      "wind": "东北风1级",
-      "humidity": "89",
+      "temp": "8",
+      "feelsLike": "5",
+      "text": "雾",
+      "wind": "东北风2级",
+      "humidity": "85",
       "alert": null
     },
     {
       "name": "深圳",
-      "temp": "17",
-      "feelsLike": "15",
+      "temp": "19",
+      "feelsLike": "16",
       "text": "阴",
-      "wind": "北风2级",
-      "humidity": "86",
+      "wind": "北风3级",
+      "humidity": "79",
       "alert": null
     },
     {
       "name": "沈阳",
-      "temp": "-11",
-      "feelsLike": "-15",
+      "temp": "-5",
+      "feelsLike": "-9",
       "text": "晴",
-      "wind": "东南风2级",
-      "humidity": "61",
-      "alert": "❄️ 橙色寒冷提示：体感低至 -15℃"
+      "wind": "西北风3级",
+      "humidity": "35",
+      "alert": null
     },
     {
       "name": "武汉",
       "temp": "3",
       "feelsLike": "-1",
       "text": "雾",
-      "wind": "东北风2级",
-      "humidity": "95",
-      "alert": null
+      "wind": "东北风4级",
+      "humidity": "93",
+      "alert": "💨 北风警报：东北风 4级"
     },
     {
       "name": "西安",
       "temp": "1",
       "feelsLike": "-3",
       "text": "阴",
-      "wind": "东北风2级",
-      "humidity": "80",
+      "wind": "西北风2级",
+      "humidity": "85",
       "alert": null
     },
     {
       "name": "漳浦",
-      "temp": "18",
-      "feelsLike": "16",
-      "text": "雾",
-      "wind": "西风2级",
-      "humidity": "92",
+      "temp": "21",
+      "feelsLike": "21",
+      "text": "阴",
+      "wind": "西南风2级",
+      "humidity": "80",
       "alert": null
     }
   ],
   "memory": {
     "北京": {
       "isAlerted": true,
-      "lastSeverity": 1
+      "lastSeverity": 0
     },
     "宁波": {
       "lastSeverity": 0
@@ -187,7 +187,7 @@
     },
     "广州": {
       "isAlerted": false,
-      "lastSeverity": 0
+      "lastSeverity": 1
     },
     "深圳": {
       "isAlerted": false,
@@ -207,7 +207,7 @@
     },
     "武汉": {
       "isAlerted": false,
-      "lastSeverity": 0
+      "lastSeverity": 1
     },
     "西安": {
       "isAlerted": false,
@@ -223,7 +223,7 @@
     },
     "沈阳": {
       "isAlerted": true,
-      "lastSeverity": 1
+      "lastSeverity": 0
     },
     "昆明": {
       "isAlerted": false,

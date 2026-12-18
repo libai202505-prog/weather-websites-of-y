@@ -58,5 +58,25 @@
     "ai_briefing_zh": "雨中带着刺骨的寒意，湿冷天气一定要捂严实。",
     "ai_briefing_en": "Chilly rain, make sure to dress warmly in this damp weather.",
     "alert": null
+  },
+  {
+    "name": "宁波",
+    "updateTime": "2026-12-18T15:37+08:00",
+    "temp": "8",
+    "feelsLike": "5",
+    "text": "雾",
+    "windDir": "西北风",
+    "windScale": "2",
+    "windSpeed": "10",
+    "wind360": "315",
+    "humidity": "96",
+    "precip": "0.0",
+    "pressure": "1026",
+    "vis": "4",
+    "dew": "9",
+    "cloud": "100",
+    "ai_briefing_zh": "大雾天气出行请开雾灯，气温 8℃ 注意添衣。",
+    "ai_briefing_en": "Foggy outside, drive safe and stay warm at 8℃.",
+    "alert": null
   }
 ]

@@ -38,5 +38,25 @@
     "ai_briefing_zh": "厦门 夜间监测中，注意保暖",
     "ai_briefing_en": "厦门: Night watch, stay warm.",
     "alert": null
+  },
+  {
+    "name": "厦门",
+    "updateTime": "2026-12-18T09:05+08:00",
+    "temp": "17",
+    "feelsLike": "15",
+    "text": "阴",
+    "windDir": "西北风",
+    "windScale": "2",
+    "windSpeed": "10",
+    "wind360": "315",
+    "humidity": "90",
+    "precip": "0.0",
+    "pressure": "1005",
+    "vis": "28",
+    "dew": "15",
+    "cloud": "92",
+    "ai_briefing_zh": "阴阴的天气带着潮湿，海边风大注意防风。",
+    "ai_briefing_en": "Overcast and humid, watch out for the coastal breeze.",
+    "alert": null
   }
 ]

@@ -38,5 +38,25 @@
     "ai_briefing_zh": "北京 夜间监测中，注意保暖",
     "ai_briefing_en": "北京: Night watch, stay warm.",
     "alert": null
+  },
+  {
+    "name": "北京",
+    "updateTime": "2026-12-18T09:05+08:00",
+    "temp": "-2",
+    "feelsLike": "-6",
+    "text": "晴",
+    "windDir": "北风",
+    "windScale": "4",
+    "windSpeed": "22",
+    "wind360": "0",
+    "humidity": "33",
+    "precip": "0.0",
+    "pressure": "1035",
+    "vis": "30",
+    "dew": "-15",
+    "cloud": "91",
+    "ai_briefing_zh": "阳光虽好但北风凛冽，出门记得穿厚羽绒服哦！",
+    "ai_briefing_en": "Sunny but chilly, wear a heavy down jacket!",
+    "alert": "💨 北风警报：北风 4级"
   }
 ]

@@ -78,5 +78,25 @@
     "ai_briefing_zh": "雨夹雪来袭，体感低至 -4℃，一定要裹紧厚外套！",
     "ai_briefing_en": "Sleet and -4℃, bundle up warm!",
     "alert": null
+  },
+  {
+    "name": "南京",
+    "updateTime": "2026-12-18T22:25+08:00",
+    "temp": "3",
+    "feelsLike": "-1",
+    "text": "雾",
+    "windDir": "北风",
+    "windScale": "4",
+    "windSpeed": "20",
+    "wind360": "0",
+    "humidity": "95",
+    "precip": "0.5",
+    "pressure": "1030",
+    "vis": "2",
+    "dew": "3",
+    "cloud": "100",
+    "ai_briefing_zh": "南京 夜间监测中，注意保暖",
+    "ai_briefing_en": "南京: Night watch, stay warm.",
+    "alert": "💨 北风警报：北风 4级"
   }
 ]

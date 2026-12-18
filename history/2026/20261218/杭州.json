@@ -78,5 +78,25 @@
     "ai_briefing_zh": "大雾迷蒙，5℃ 的气温透着寒意，添件衣服吧。",
     "ai_briefing_en": "Foggy and chilly at 5℃, add a layer.",
     "alert": null
+  },
+  {
+    "name": "杭州",
+    "updateTime": "2026-12-18T22:25+08:00",
+    "temp": "6",
+    "feelsLike": "1",
+    "text": "小雨",
+    "windDir": "西北风",
+    "windScale": "4",
+    "windSpeed": "23",
+    "wind360": "315",
+    "humidity": "98",
+    "precip": "0.4",
+    "pressure": "1026",
+    "vis": "2",
+    "dew": "6",
+    "cloud": "100",
+    "ai_briefing_zh": "杭州 夜间监测中，注意保暖",
+    "ai_briefing_en": "杭州: Night watch, stay warm.",
+    "alert": "💨 北风警报：西北风 4级"
   }
 ]

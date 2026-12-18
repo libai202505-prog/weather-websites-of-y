@@ -78,5 +78,25 @@
     "ai_briefing_zh": "大雾加降温，体感只有 -1℃，出行注意保暖防滑。",
     "ai_briefing_en": "Foggy and -1℃, watch out for cold and slips.",
     "alert": "💨 北风警报：东北风 4级"
+  },
+  {
+    "name": "武汉",
+    "updateTime": "2026-12-18T22:25+08:00",
+    "temp": "3",
+    "feelsLike": "-1",
+    "text": "雾",
+    "windDir": "东北风",
+    "windScale": "4",
+    "windSpeed": "25",
+    "wind360": "45",
+    "humidity": "80",
+    "precip": "0.0",
+    "pressure": "1033",
+    "vis": "5",
+    "dew": "3",
+    "cloud": "100",
+    "ai_briefing_zh": "武汉 夜间监测中，注意保暖",
+    "ai_briefing_en": "武汉: Night watch, stay warm.",
+    "alert": "💨 北风警报：东北风 4级"
   }
 ]

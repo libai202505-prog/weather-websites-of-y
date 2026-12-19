@@ -38,5 +38,25 @@
     "ai_briefing_zh": "雨水夹着北风，湿冷加剧，注意添衣！",
     "ai_briefing_en": "Rain and northern wind, dress warmly against chill.",
     "alert": "💨 北风警报：北风 4级"
+  },
+  {
+    "name": "宁波",
+    "updateTime": "2026-12-19T11:48+08:00",
+    "temp": "8",
+    "feelsLike": "3",
+    "text": "阵雨",
+    "windDir": "西北风",
+    "windScale": "4",
+    "windSpeed": "20",
+    "wind360": "315",
+    "humidity": "97",
+    "precip": "1.2",
+    "pressure": "1028",
+    "vis": "3",
+    "dew": "8",
+    "cloud": "100",
+    "ai_briefing_zh": "阵雨夹着大风，湿度大体感阴冷，出门记得备好雨具！",
+    "ai_briefing_en": "Showers and strong winds make it damp and cold, bring your rain gear!",
+    "alert": "💨 北风警报：西北风 4级"
   }
 ]

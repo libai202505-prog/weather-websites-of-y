@@ -38,5 +38,25 @@
     "ai_briefing_zh": "雨水加降温，体感冰凉，记得多穿御寒！",
     "ai_briefing_en": "Cold rain, please wear warm winter clothes!",
     "alert": "💨 北风警报：北风 4级"
+  },
+  {
+    "name": "杭州",
+    "updateTime": "2026-12-19T11:48+08:00",
+    "temp": "4",
+    "feelsLike": "-3",
+    "text": "雨夹雪",
+    "windDir": "北风",
+    "windScale": "5",
+    "windSpeed": "36",
+    "wind360": "0",
+    "humidity": "94",
+    "precip": "2.3",
+    "pressure": "1026",
+    "vis": "10",
+    "dew": "4",
+    "cloud": "100",
+    "ai_briefing_zh": "雨夹雪加上大风，体感冰冷，快穿上最厚的冬衣吧！",
+    "ai_briefing_en": "Sleet and strong winds feel freezing, wear your heaviest winter coat!",
+    "alert": "💨 北风警报：北风 5级"
   }
 ]

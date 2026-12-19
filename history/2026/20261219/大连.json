@@ -58,5 +58,25 @@
     "ai_briefing_zh": "零度冰冻天，北风微凉，防寒保暖工作不能偷懒哦！",
     "ai_briefing_en": "Freezing zero degrees with a cool breeze, don't skimp on staying warm!",
     "alert": null
+  },
+  {
+    "name": "大连",
+    "updateTime": "2026-12-19T18:05+08:00",
+    "temp": "-5",
+    "feelsLike": "-10",
+    "text": "阴",
+    "windDir": "北风",
+    "windScale": "5",
+    "windSpeed": "34",
+    "wind360": "0",
+    "humidity": "33",
+    "precip": "0.0",
+    "pressure": "1027",
+    "vis": "30",
+    "dew": "-13",
+    "cloud": "10",
+    "ai_briefing_zh": "大连 夜间监测中，注意保暖",
+    "ai_briefing_en": "大连: Night watch, stay warm.",
+    "alert": "💨 北风警报：北风 5级"
   }
 ]

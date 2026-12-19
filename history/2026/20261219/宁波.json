@@ -58,5 +58,25 @@
     "ai_briefing_zh": "阵雨夹着大风，湿度大体感阴冷，出门记得备好雨具！",
     "ai_briefing_en": "Showers and strong winds make it damp and cold, bring your rain gear!",
     "alert": "💨 北风警报：西北风 4级"
+  },
+  {
+    "name": "宁波",
+    "updateTime": "2026-12-19T18:05+08:00",
+    "temp": "4",
+    "feelsLike": "-1",
+    "text": "小雨",
+    "windDir": "西北风",
+    "windScale": "5",
+    "windSpeed": "37",
+    "wind360": "315",
+    "humidity": "94",
+    "precip": "1.8",
+    "pressure": "1030",
+    "vis": "9",
+    "dew": "5",
+    "cloud": "100",
+    "ai_briefing_zh": "宁波 夜间监测中，注意保暖",
+    "ai_briefing_en": "宁波: Night watch, stay warm.",
+    "alert": "💨 北风警报：西北风 5级"
   }
 ]

@@ -58,5 +58,25 @@
     "ai_briefing_zh": "雨雪交加体感刺骨，今天尽量减少外出，注意防寒！",
     "ai_briefing_en": "Freezing sleet and cold, stay indoors if you can and keep warm!",
     "alert": "💨 北风警报：北风 4级"
+  },
+  {
+    "name": "南京",
+    "updateTime": "2026-12-19T18:05+08:00",
+    "temp": "1",
+    "feelsLike": "-3",
+    "text": "雾",
+    "windDir": "北风",
+    "windScale": "5",
+    "windSpeed": "29",
+    "wind360": "0",
+    "humidity": "97",
+    "precip": "0.0",
+    "pressure": "1031",
+    "vis": "4",
+    "dew": "1",
+    "cloud": "99",
+    "ai_briefing_zh": "南京 夜间监测中，注意保暖",
+    "ai_briefing_en": "南京: Night watch, stay warm.",
+    "alert": "💨 北风警报：北风 5级"
   }
 ]

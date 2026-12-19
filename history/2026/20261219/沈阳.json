@@ -58,5 +58,25 @@
     "ai_briefing_zh": "阳光虽在但寒风刺骨，棉衣棉裤一定要安排上！",
     "ai_briefing_en": "Sunny but biting cold, make sure to wear your warmest winter gear!",
     "alert": null
+  },
+  {
+    "name": "沈阳",
+    "updateTime": "2026-12-19T18:05+08:00",
+    "temp": "-13",
+    "feelsLike": "-16",
+    "text": "晴",
+    "windDir": "东北风",
+    "windScale": "2",
+    "windSpeed": "9",
+    "wind360": "45",
+    "humidity": "50",
+    "precip": "0.0",
+    "pressure": "1033",
+    "vis": "30",
+    "dew": "-20",
+    "cloud": "0",
+    "ai_briefing_zh": "沈阳 夜间监测中，注意保暖",
+    "ai_briefing_en": "沈阳: Night watch, stay warm.",
+    "alert": "❄️ 橙色寒冷提示：体感低至 -16℃"
   }
 ]

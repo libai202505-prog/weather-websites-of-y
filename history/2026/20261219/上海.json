@@ -58,5 +58,25 @@
     "ai_briefing_zh": "小雨伴着阵阵凉意，出行别忘带好雨伞，注意添衣！",
     "ai_briefing_en": "Light rain with a chill, don't forget your umbrella and stay warm!",
     "alert": null
+  },
+  {
+    "name": "上海",
+    "updateTime": "2026-12-19T18:05+08:00",
+    "temp": "5",
+    "feelsLike": "1",
+    "text": "小雨",
+    "windDir": "东风",
+    "windScale": "2",
+    "windSpeed": "12",
+    "wind360": "90",
+    "humidity": "89",
+    "precip": "1.4",
+    "pressure": "1033",
+    "vis": "20",
+    "dew": "4",
+    "cloud": "100",
+    "ai_briefing_zh": "上海 夜间监测中，注意保暖",
+    "ai_briefing_en": "上海: Night watch, stay warm.",
+    "alert": null
   }
 ]

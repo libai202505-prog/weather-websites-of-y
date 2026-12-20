@@ -78,5 +78,25 @@
     "ai_briefing_zh": "多云且风大，气温 4℃，体感冰凉，一定要捂严实点。",
     "ai_briefing_en": "Cloudy and windy, temp 4℃, feeling freezing, wrap up warm.",
     "alert": "💨 北风警报：北风 5级"
+  },
+  {
+    "name": "杭州",
+    "updateTime": "2026-12-20T21:48+08:00",
+    "temp": "1",
+    "feelsLike": "-2",
+    "text": "晴",
+    "windDir": "西北风",
+    "windScale": "2",
+    "windSpeed": "7",
+    "wind360": "315",
+    "humidity": "66",
+    "precip": "0.0",
+    "pressure": "1030",
+    "vis": "15",
+    "dew": "-5",
+    "cloud": "0",
+    "ai_briefing_zh": "杭州 夜间监测中，注意保暖",
+    "ai_briefing_en": "杭州: Night watch, stay warm.",
+    "alert": null
   }
 ]

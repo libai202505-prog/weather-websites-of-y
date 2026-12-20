@@ -58,5 +58,25 @@
     "ai_briefing_zh": "北风携着凉意，湿度较高，出门记得添件衣服。",
     "ai_briefing_en": "Breezy and humid, remember to put on a jacket.",
     "alert": "💨 北风警报：北风 4级"
+  },
+  {
+    "name": "厦门",
+    "updateTime": "2026-12-20T15:25+08:00",
+    "temp": "14",
+    "feelsLike": "9",
+    "text": "阴",
+    "windDir": "东风",
+    "windScale": "5",
+    "windSpeed": "32",
+    "wind360": "90",
+    "humidity": "63",
+    "precip": "0.0",
+    "pressure": "1007",
+    "vis": "30",
+    "dew": "9",
+    "cloud": "10",
+    "ai_briefing_zh": "阴天风有些大，气温 14℃，海边风寒记得添衣。",
+    "ai_briefing_en": "Overcast and breezy, temp 14℃, add a layer near the windy coast.",
+    "alert": null
   }
 ]

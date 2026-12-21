@@ -38,5 +38,25 @@
     "ai_briefing_zh": "天气多云，体感零下 4℃，海边风寒记得穿挡风衣物。",
     "ai_briefing_en": "Cloudy and feels like -4℃, wear windproof clothes by the sea.",
     "alert": null
+  },
+  {
+    "name": "大连",
+    "updateTime": "2026-12-21T12:05+08:00",
+    "temp": "3",
+    "feelsLike": "0",
+    "text": "多云",
+    "windDir": "西风",
+    "windScale": "4",
+    "windSpeed": "22",
+    "wind360": "270",
+    "humidity": "37",
+    "precip": "0.0",
+    "pressure": "1016",
+    "vis": "22",
+    "dew": "-7",
+    "cloud": "0",
+    "ai_briefing_zh": "晴中带云风吹微凉，保暖抗风才是今天的重点。",
+    "ai_briefing_en": "Partly cloudy and breezy, keeping warm is the priority.",
+    "alert": null
   }
 ]

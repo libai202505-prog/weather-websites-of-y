@@ -58,5 +58,25 @@
     "ai_briefing_zh": "云层遮挡了太阳，西北风里透着凉，多穿点。",
     "ai_briefing_en": "Cloudy with a cool northwest wind, wear extra layers.",
     "alert": null
+  },
+  {
+    "name": "宁波",
+    "updateTime": "2026-12-21T20:25+08:00",
+    "temp": "1",
+    "feelsLike": "-2",
+    "text": "雾",
+    "windDir": "西风",
+    "windScale": "1",
+    "windSpeed": "5",
+    "wind360": "270",
+    "humidity": "83",
+    "precip": "0.0",
+    "pressure": "1032",
+    "vis": "6",
+    "dew": "-4",
+    "cloud": "0",
+    "ai_briefing_zh": "宁波 夜间监测中，注意保暖",
+    "ai_briefing_en": "宁波: Night watch, stay warm.",
+    "alert": null
   }
 ]

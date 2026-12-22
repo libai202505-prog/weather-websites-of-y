@@ -38,5 +38,25 @@
     "ai_briefing_zh": "天气虽好但风大冰冷，出门记得裹紧羽绒服哦。",
     "ai_briefing_en": "Sunny but freezing, please bundle up warmly.",
     "alert": null
+  },
+  {
+    "name": "北京",
+    "updateTime": "2026-12-22T18:48+08:00",
+    "temp": "-1",
+    "feelsLike": "-4",
+    "text": "霾",
+    "windDir": "西南风",
+    "windScale": "2",
+    "windSpeed": "6",
+    "wind360": "225",
+    "humidity": "60",
+    "precip": "0.0",
+    "pressure": "1021",
+    "vis": "8",
+    "dew": "-9",
+    "cloud": "10",
+    "ai_briefing_zh": "霾重气温低，出门记得戴口罩呀！",
+    "ai_briefing_en": "Hazy and cold, please wear a mask outside!",
+    "alert": null
   }
 ]

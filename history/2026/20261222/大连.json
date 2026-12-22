@@ -38,5 +38,25 @@
     "ai_briefing_zh": "空气轻度雾霾，海风微凉注意添衣保暖。",
     "ai_briefing_en": "Hazy with a cool breeze, keep warm outdoors.",
     "alert": null
+  },
+  {
+    "name": "大连",
+    "updateTime": "2026-12-22T18:48+08:00",
+    "temp": "3",
+    "feelsLike": "0",
+    "text": "霾",
+    "windDir": "西南风",
+    "windScale": "3",
+    "windSpeed": "17",
+    "wind360": "225",
+    "humidity": "64",
+    "precip": "0.0",
+    "pressure": "1015",
+    "vis": "7",
+    "dew": "-1",
+    "cloud": "10",
+    "ai_briefing_zh": "轻度霾来袭，出行记得戴好防护哦。",
+    "ai_briefing_en": "Mild haze around, please protect yourself outside.",
+    "alert": null
   }
 ]

@@ -18,5 +18,25 @@
     "ai_briefing_zh": "南京 夜间监测中，注意保暖",
     "ai_briefing_en": "南京: Night watch, stay warm.",
     "alert": null
+  },
+  {
+    "name": "南京",
+    "updateTime": "2026-12-22T10:48+08:00",
+    "temp": "4",
+    "feelsLike": "1",
+    "text": "霾",
+    "windDir": "东南风",
+    "windScale": "3",
+    "windSpeed": "14",
+    "wind360": "135",
+    "humidity": "62",
+    "precip": "0.0",
+    "pressure": "1025",
+    "vis": "5",
+    "dew": "-2",
+    "cloud": "10",
+    "ai_briefing_zh": "雾霾天气能见度低，出门记得戴好口罩。",
+    "ai_briefing_en": "Hazy day, please wear a mask outside.",
+    "alert": null
   }
 ]

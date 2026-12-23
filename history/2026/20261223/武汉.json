@@ -38,5 +38,25 @@
     "ai_briefing_zh": "武汉 夜间监测中，注意保暖",
     "ai_briefing_en": "武汉: Night watch, stay warm.",
     "alert": null
+  },
+  {
+    "name": "武汉",
+    "updateTime": "2026-12-23T12:37+08:00",
+    "temp": "7",
+    "feelsLike": "4",
+    "text": "霾",
+    "windDir": "西风",
+    "windScale": "2",
+    "windSpeed": "8",
+    "wind360": "270",
+    "humidity": "65",
+    "precip": "0.0",
+    "pressure": "1026",
+    "vis": "6",
+    "dew": "3",
+    "cloud": "91",
+    "ai_briefing_zh": "微风伴着轻霾，记得做好防护再出门。",
+    "ai_briefing_en": "Light haze outside, stay protected on your way.",
+    "alert": null
   }
 ]

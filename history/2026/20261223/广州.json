@@ -58,5 +58,25 @@
     "ai_briefing_zh": "阳光正好不冷不热，适合出门走走呢。",
     "ai_briefing_en": "Lovely sunny day, perfect for a walk!",
     "alert": null
+  },
+  {
+    "name": "广州",
+    "updateTime": "2026-12-23T19:48+08:00",
+    "temp": "17",
+    "feelsLike": "15",
+    "text": "阴",
+    "windDir": "北风",
+    "windScale": "4",
+    "windSpeed": "24",
+    "wind360": "0",
+    "humidity": "74",
+    "precip": "0.0",
+    "pressure": "1011",
+    "vis": "30",
+    "dew": "15",
+    "cloud": "91",
+    "ai_briefing_zh": "北风伴着阴凉，气温适宜，很适合出门散步呢。",
+    "ai_briefing_en": "Cool north wind and nice temperature, great for a walk.",
+    "alert": "💨 北风警报：北风 4级"
   }
 ]

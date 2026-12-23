@@ -58,5 +58,25 @@
     "ai_briefing_zh": "雾气蒙蒙湿气重，添衣保暖别着凉。",
     "ai_briefing_en": "Foggy and humid, stay warm to avoid catching a cold.",
     "alert": null
+  },
+  {
+    "name": "宁波",
+    "updateTime": "2026-12-23T19:48+08:00",
+    "temp": "9",
+    "feelsLike": "7",
+    "text": "雾",
+    "windDir": "西北风",
+    "windScale": "2",
+    "windSpeed": "7",
+    "wind360": "315",
+    "humidity": "78",
+    "precip": "0.0",
+    "pressure": "1026",
+    "vis": "6",
+    "dew": "6",
+    "cloud": "96",
+    "ai_briefing_zh": "大雾天气视野不佳，通勤路上请注意安全哦。",
+    "ai_briefing_en": "Foggy with poor visibility, please stay safe on your commute.",
+    "alert": null
   }
 ]

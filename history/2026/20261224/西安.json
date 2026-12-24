@@ -38,5 +38,25 @@
     "ai_briefing_zh": "西安 夜间监测中，注意保暖",
     "ai_briefing_en": "西安: Night watch, stay warm.",
     "alert": null
+  },
+  {
+    "name": "西安",
+    "updateTime": "2026-12-24T13:25+08:00",
+    "temp": "8",
+    "feelsLike": "5",
+    "text": "多云",
+    "windDir": "西北风",
+    "windScale": "4",
+    "windSpeed": "22",
+    "wind360": "315",
+    "humidity": "32",
+    "precip": "0.0",
+    "pressure": "985",
+    "vis": "16",
+    "dew": "-6",
+    "cloud": "91",
+    "ai_briefing_zh": "西北风有点劲，防风保暖可别落下。",
+    "ai_briefing_en": "Breezy northwesterly wind, keep windproof.",
+    "alert": "💨 北风警报：西北风 4级"
   }
 ]

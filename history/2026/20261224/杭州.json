@@ -38,5 +38,25 @@
     "ai_briefing_zh": "杭州 夜间监测中，注意保暖",
     "ai_briefing_en": "杭州: Night watch, stay warm.",
     "alert": null
+  },
+  {
+    "name": "杭州",
+    "updateTime": "2026-12-24T13:25+08:00",
+    "temp": "6",
+    "feelsLike": "3",
+    "text": "阴",
+    "windDir": "西北风",
+    "windScale": "1",
+    "windSpeed": "3",
+    "wind360": "315",
+    "humidity": "96",
+    "precip": "0.5",
+    "pressure": "1021",
+    "vis": "2",
+    "dew": "5",
+    "cloud": "100",
+    "ai_briefing_zh": "空气湿润微冷，加件外套才能暖烘烘的。",
+    "ai_briefing_en": "Damp and chilly, add a jacket to stay cozy.",
+    "alert": null
   }
 ]

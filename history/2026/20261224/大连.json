@@ -58,5 +58,25 @@
     "ai_briefing_zh": "海风微凉，大风天保暖防寒不能少。",
     "ai_briefing_en": "Breezy and chilly, keep warm against the wind.",
     "alert": null
+  },
+  {
+    "name": "大连",
+    "updateTime": "2026-12-24T21:05+08:00",
+    "temp": "-2",
+    "feelsLike": "-6",
+    "text": "阴",
+    "windDir": "北风",
+    "windScale": "5",
+    "windSpeed": "30",
+    "wind360": "0",
+    "humidity": "54",
+    "precip": "0.0",
+    "pressure": "1018",
+    "vis": "17",
+    "dew": "-8",
+    "cloud": "100",
+    "ai_briefing_zh": "大风降温，气温 -2℃ 左右，防风保暖是关键。",
+    "ai_briefing_en": "Windy and chilly at -2℃, wind protection is key.",
+    "alert": "💨 北风警报：北风 5级"
   }
 ]

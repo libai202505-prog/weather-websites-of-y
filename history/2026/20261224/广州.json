@@ -58,5 +58,25 @@
     "ai_briefing_zh": "气温挺舒服的，适合出门散步感受微风。",
     "ai_briefing_en": "Comfortable temperature, great for a nice walk.",
     "alert": null
+  },
+  {
+    "name": "广州",
+    "updateTime": "2026-12-24T21:05+08:00",
+    "temp": "16",
+    "feelsLike": "14",
+    "text": "阴",
+    "windDir": "北风",
+    "windScale": "3",
+    "windSpeed": "17",
+    "wind360": "0",
+    "humidity": "80",
+    "precip": "0.0",
+    "pressure": "1011",
+    "vis": "30",
+    "dew": "14",
+    "cloud": "99",
+    "ai_briefing_zh": "阴天柔和，气温 16℃ 左右，体感舒适适合出行。",
+    "ai_briefing_en": "Overcast and mild at 16℃, comfortable for going out.",
+    "alert": null
   }
 ]
